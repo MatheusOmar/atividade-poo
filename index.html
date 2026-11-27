@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>POO - Atividade</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>POO em JavaScript</h1>
+      <p>Lição de casa - Exercício 1 e 2</p>
+    </header>
+
+    <!-- EXERCÍCIO 1 -->
+    <h2>Exercício 1 - Funcionários</h2>
+    <button onclick="adicionarFuncionario()">+ Adicionar Funcionário</button>
+    <div class="cards" id="lista-funcionarios"></div>
+
+    <!-- EXERCÍCIO 2 -->
+    <h2>Exercício 2 - Locadora de Veículos</h2>
+
+    <!-- FORMULÁRIO PARA ADICIONAR VEÍCULO -->
+    <div class="form-add">
+      <input id="marca" placeholder="Marca ex: Toyota" />
+      <input id="modelo" placeholder="Modelo ex: Corolla" />
+      <input id="diaria" type="number" placeholder="Diária ex: 200" />
+      <select id="tipo">
+        <option value="carro">Carro</option>
+        <option value="moto">Moto</option>
+      </select>
+      <button onclick="adicionarVeiculo()">+ Adicionar Veículo</button>
+    </div>
+
+    <div class="cards" id="lista-veiculos"></div>
+
+    <div class="total">
+      Total da locadora por 3 dias<br />
+      <b id="total-locadora">R$ 0</b>
+    </div>
+
+    <script src="estrutura.js"></script>
+  </body>
+</html>
